@@ -230,6 +230,8 @@ kbd {
 
 /* Welcome */
 .welcome { width: 100%; max-width: 760px; margin: 0 auto; padding: 9vh 20px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.welcome-avatar { width: 186px; height:186px; flex: none; border-radius: 50%; overflow: hidden; border: 3px solid var(--bg-elev); box-shadow: 0 0 0 2px var(--accent), var(--shadow); animation: rise .5s var(--ease) both; }
+.welcome-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .welcome h1 { margin: 20px 0 8px; font-size: clamp(26px, 4vw, 34px); font-weight: 700; letter-spacing: -.025em; }
 .welcome-sub { margin: 0 0 32px; color: var(--muted); max-width: 520px; font-size: 15.5px; }
 .prompt-grid { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
@@ -337,6 +339,7 @@ kbd {
 @media (max-width: 560px) {
   .prompt-grid { grid-template-columns: minmax(0, 1fr); }
   .welcome { padding-top: 5vh; }
+  .welcome-avatar { width: 76px; height: 76px; }
   .composer-hint { display: none; }
   .thread, .bottom { padding-left: 14px; padding-right: 14px; }
   .msg { gap: 10px; }

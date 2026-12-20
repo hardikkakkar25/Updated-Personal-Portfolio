@@ -19,7 +19,7 @@ def get_profile():
 
 def public_profile():
     p = get_profile()
-    return {k: p.get(k) for k in ("name", "initials", "title", "tagline", "location", "contact", "suggested_prompts")}
+    return {k: p.get(k) for k in ("name", "initials", "image", "title", "tagline", "location", "contact", "suggested_prompts")}
 
 
 def system_prompt():

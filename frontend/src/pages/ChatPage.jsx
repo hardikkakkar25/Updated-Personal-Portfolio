@@ -219,7 +219,7 @@ export default function ChatPage() {
               </div>
               <div className="topbar-right">
                 {profile.contact?.resume && (
-                  <a className="btn ghost hide-sm" href={profile.contact.resume} target="_blank" rel="noreferrer">Résumé</a>
+                  <a className="btn ghost hide-sm" href={profile.contact.resume} target="_blank" rel="noreferrer">Resume</a>
                 )}
                 {profile.contact?.email && (
                   <a className="btn primary hide-sm" href={`mailto:${profile.contact.email}`}><Mail size={15} /> Contact</a>
@@ -231,7 +231,7 @@ export default function ChatPage() {
             <div className="chat-scroll" ref={scrollRef} onScroll={onScroll}>
               {empty ? (
                 <section className="welcome">
-                  <div className="avatar xl">{profile.initials}</div>
+                  <div className="welcome-avatar"><img src={profile.image} alt={profile.name} /></div>
                   <h1>Hi, I'm {profile.name.split(' ')[0]} 👋</h1>
                   <p className="welcome-sub">{profile.tagline} Ask my AI assistant anything about my work.</p>
                   <div className="prompt-grid">

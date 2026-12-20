@@ -2,49 +2,88 @@
   "_note": "EDIT THIS FILE with your real details. The chatbot answers ONLY from what is written here.",
   "name": "Hardik Kakkar",
   "initials": "HK",
-  "title": "Software Engineer · AI & Full-Stack",
-  "location": "India",
-  "tagline": "I build intelligent, production-grade web products.",
-  "summary": "I'm a software engineer who enjoys turning ideas into polished products. I work across the stack, from React frontends to Python/Django backends, and I love integrating AI and LLMs into real-world applications.",
+  "image": "/profile-img.jpeg",
+  "title": "AI Engineer · Full-Stack Developer",
+  "location": "Germany",
+  "tagline": "I build web applications with LLMs at their core and ship them to production.",
+  "summary": "I started coding by reverse-engineering the apps I used every day, and that curiosity grew into 2.5 years as a Full-Stack Developer and AI Engineer. I build web applications end to end with React, Next.js, Node.js and Python, and put LLMs at their core with RAG, agent workflows and evaluation, then ship them with Docker, Kubernetes and MLflow. My M.Sc. research on LLM serving and MLOps at TU Ilmenau adds the infrastructure view of how AI systems run in production.",
   "what_i_do": [
-    "Design and build full-stack web applications with React and Django",
-    "Integrate LLMs (local and hosted) into products: chatbots, RAG and automation",
-    "Design REST APIs, data models and dashboards",
-    "Ship clean, maintainable code with a focus on user experience"
+    "Build full-stack web applications end to end with React, Next.js, Node.js and Python",
+    "Put LLMs at the core of products with RAG, agent workflows and answer evaluation",
+    "Automate data pipelines that connect business systems in real time",
+    "Ship and run AI systems in production with Docker, Kubernetes, CI/CD and MLflow",
+    "Research LLM serving and MLOps as part of my M.Sc. at TU Ilmenau"
   ],
   "skills": {
-    "Languages": [
+    "AI & LLMs": [
+      "LLM Integration",
+      "RAG",
+      "LangChain",
+      "LlamaIndex",
+      "Agent Workflows",
+      "MCP Servers",
+      "Vector Databases",
+      "Ollama"
+    ],
+    "ML & MLOps": [
       "Python",
-      "JavaScript",
-      "TypeScript",
-      "SQL"
+      "scikit-learn",
+      "PyTorch",
+      "TensorFlow",
+      "Pandas",
+      "NumPy",
+      "MLflow",
+      "Model Evaluation",
+      "LLM Serving"
     ],
     "Frontend": [
       "React",
-      "Vite",
-      "HTML/CSS",
-      "Tailwind"
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Redux",
+      "Angular",
+      "HTML5",
+      "CSS3",
+      "Figma"
     ],
-    "Backend": [
-      "Django",
-      "Django REST Framework",
+    "Backend & Data": [
+      "Node.js",
+      "NestJS",
       "FastAPI",
-      "Node.js"
-    ],
-    "AI / ML": [
-      "Ollama",
-      "LLM integration",
-      "Prompt engineering",
-      "RAG"
-    ],
-    "Tools": [
-      "Git",
-      "Docker",
+      "Django",
+      "Spring Boot",
+      "REST APIs",
       "PostgreSQL",
+      "MongoDB",
+      "Kafka"
+    ],
+    "DevOps & Cloud": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Terraform",
+      "CI/CD",
+      "GitLab",
+      "Git",
       "Linux"
     ]
   },
   "projects": [
+    {
+      "name": "AI-Powered Role-Based CRM",
+      "year": "2026",
+      "description": "Lets small businesses track inventories and properties in one place instead of scattered spreadsheets, with role-based access and an LLM assistant that answers questions in plain language.",
+      "tech": [
+        "Next.js",
+        "NestJS",
+        "TypeScript",
+        "PostgreSQL",
+        "RAG",
+        "Docker"
+      ],
+      "link": ""
+    },
     {
       "name": "AI Portfolio Assistant",
       "description": "This site: a conversational portfolio powered by a local LLM (Ollama), with a React frontend, Django backend and an analytics dashboard.",
@@ -54,49 +93,86 @@
         "Ollama"
       ],
       "link": ""
-    },
-    {
-      "name": "Project Two",
-      "description": "Replace with a short description of a project you're proud of: what problem it solves and the impact.",
-      "tech": [
-        "Python",
-        "PostgreSQL"
-      ],
-      "link": ""
-    },
-    {
-      "name": "Project Three",
-      "description": "Replace with another project. Mention scale, users or results if you can.",
-      "tech": [
-        "React",
-        "Node.js"
-      ],
-      "link": ""
     }
   ],
   "experience": [
     {
-      "role": "Software Engineer",
-      "company": "Your Company",
-      "period": "2023 – Present",
+      "role": "Software Engineer (AI & Full-Stack), Team Lead",
+      "company": "Wellness Extract",
+      "location": "Remote",
+      "period": "09/2025 – 02/2026",
       "highlights": [
-        "Replace with an accomplishment and its measurable impact",
-        "Replace with another accomplishment"
+        "Built a RAG-based AI chatbot (LLM, embeddings, vector database) used by a 20-person marketing team to query company data, evaluating its answers against a reference set.",
+        "Saved 40 hours per week of manual work by building automated data pipelines in Python that connect 3 systems (Amazon SP-API, Shopify, ERP) in real time.",
+        "Led 4 developers in Scrum with code reviews and Docker-based deployments, replacing a manual spreadsheet process."
+      ]
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Alert Enterprise",
+      "location": "India",
+      "period": "08/2024 – 08/2025",
+      "highlights": [
+        "Developed React frontends and Java/Spring backend APIs for a platform serving 4 customer tenants at 99.9% uptime.",
+        "Built a predictive ML risk-scoring model (Python, scikit-learn) with labelled data and metric-based evaluation.",
+        "Secured APIs with OAuth 2.0/JWT and shipped through Docker-based CI/CD with integration tests."
+      ]
+    },
+    {
+      "role": "Software Engineer Trainee",
+      "company": "Alert Enterprise",
+      "location": "India",
+      "period": "08/2023 – 07/2024",
+      "highlights": [
+        "Delivered 5 production full-stack web applications with React, Node.js and SQL, from UI to REST API and database."
       ]
     }
   ],
   "education": [
     {
-      "degree": "B.Tech in Computer Science",
-      "institution": "Your University",
-      "period": "2019 – 2023"
+      "degree": "M.Sc. Research in Computer and Systems Engineering",
+      "institution": "Technische Universität Ilmenau",
+      "location": "Germany",
+      "period": "04/2026 – Present"
+    },
+    {
+      "degree": "B.E. Computer Science and Engineering (GPA 1.3, German scale)",
+      "institution": "Chitkara University",
+      "location": "India",
+      "period": "2020 – 2024"
     }
   ],
+  "publications": [
+    {
+      "title": "AI Infrastructure for Large Language Models: A Comparative Review of Serving Techniques and Their Implications for MLOps Practice",
+      "authors": "H. Kakkar",
+      "venue": "CCSE 2026, TU Ilmenau",
+      "status": "Accepted, poster presentation (09/2026)"
+    }
+  ],
+  "certifications": [
+    "Generative AI for Beginners (Udemy): LLMs, RAG, QLoRA, Agents",
+    "AWS Certified Cloud Practitioner (exam scheduled for December 2026)"
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "level": "Fluent (professional working proficiency)"
+    },
+    {
+      "language": "German",
+      "level": ""
+    }
+  ],
+  "volunteering": [
+    "Study guidance for international prospective students via LinkedIn (university choice, applications); my own initiative, ongoing"
+  ],
   "contact": {
-    "email": "you@example.com",
-    "linkedin": "https://www.linkedin.com/in/your-handle",
-    "github": "https://github.com/your-handle",
-    "resume": ""
+    "email": "hardik.kakkar@outlook.com",
+    "linkedin": "https://www.linkedin.com/in/hardikkakkar/",
+    "github": "https://github.com/hardikkakkar25/",
+    "website": "https://hardik-kakkar.netlify.app/",
+    "resume": "/Hardik_Kakkar_Resume_AI_Engineer_FullStack.pdf"
   },
   "suggested_prompts": [
     {
