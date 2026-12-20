@@ -1,0 +1,139 @@
+{
+  "_note": "EDIT THIS FILE with your real details. The chatbot answers ONLY from what is written here.",
+  "name": "Hardik Kakkar",
+  "initials": "HK",
+  "title": "Software Engineer · AI & Full-Stack",
+  "location": "India",
+  "tagline": "I build intelligent, production-grade web products.",
+  "summary": "I'm a software engineer who enjoys turning ideas into polished products. I work across the stack, from React frontends to Python/Django backends, and I love integrating AI and LLMs into real-world applications.",
+  "what_i_do": [
+    "Design and build full-stack web applications with React and Django",
+    "Integrate LLMs (local and hosted) into products: chatbots, RAG and automation",
+    "Design REST APIs, data models and dashboards",
+    "Ship clean, maintainable code with a focus on user experience"
+  ],
+  "skills": {
+    "Languages": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+    ],
+    "Frontend": [
+      "React",
+      "Vite",
+      "HTML/CSS",
+      "Tailwind"
+    ],
+    "Backend": [
+      "Django",
+      "Django REST Framework",
+      "FastAPI",
+      "Node.js"
+    ],
+    "AI / ML": [
+      "Ollama",
+      "LLM integration",
+      "Prompt engineering",
+      "RAG"
+    ],
+    "Tools": [
+      "Git",
+      "Docker",
+      "PostgreSQL",
+      "Linux"
+    ]
+  },
+  "projects": [
+    {
+      "name": "AI Portfolio Assistant",
+      "description": "This site: a conversational portfolio powered by a local LLM (Ollama), with a React frontend, Django backend and an analytics dashboard.",
+      "tech": [
+        "React",
+        "Django",
+        "Ollama"
+      ],
+      "link": ""
+    },
+    {
+      "name": "Project Two",
+      "description": "Replace with a short description of a project you're proud of: what problem it solves and the impact.",
+      "tech": [
+        "Python",
+        "PostgreSQL"
+      ],
+      "link": ""
+    },
+    {
+      "name": "Project Three",
+      "description": "Replace with another project. Mention scale, users or results if you can.",
+      "tech": [
+        "React",
+        "Node.js"
+      ],
+      "link": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Your Company",
+      "period": "2023 – Present",
+      "highlights": [
+        "Replace with an accomplishment and its measurable impact",
+        "Replace with another accomplishment"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "Your University",
+      "period": "2019 – 2023"
+    }
+  ],
+  "contact": {
+    "email": "you@example.com",
+    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "github": "https://github.com/your-handle",
+    "resume": ""
+  },
+  "suggested_prompts": [
+    {
+      "label": "Who are you?",
+      "prompt": "Who are you?",
+      "icon": "user",
+      "hint": "A quick introduction"
+    },
+    {
+      "label": "What do you do?",
+      "prompt": "What do you do?",
+      "icon": "briefcase",
+      "hint": "My focus and expertise"
+    },
+    {
+      "label": "Projects",
+      "prompt": "Tell me about your projects",
+      "icon": "folder",
+      "hint": "Things I've built"
+    },
+    {
+      "label": "Skills",
+      "prompt": "What are your technical skills?",
+      "icon": "code",
+      "hint": "Languages, frameworks & tools"
+    },
+    {
+      "label": "Experience",
+      "prompt": "Walk me through your experience",
+      "icon": "trending",
+      "hint": "Roles and highlights"
+    },
+    {
+      "label": "Contact",
+      "prompt": "How can I get in touch with you?",
+      "icon": "mail",
+      "hint": "Ways to reach me"
+    }
+  ]
+}
